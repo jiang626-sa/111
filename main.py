@@ -95,7 +95,7 @@ def main(users, action=False):
         if not captcha_pre_fetched and (
             now.hour > 19 or (now.hour == 19 and now.minute == 59 and now.second >= 48)
         ):
-            logging.info("⏱️ 到达 19:59:55，开始提前解算滑块验证码...")
+            logging.info("⏱️ 到达 19:59:48，开始提前解算滑块验证码...")
             for runner in runners:
                 runner["session"].pre_fetch_captcha()
             captcha_pre_fetched = True
