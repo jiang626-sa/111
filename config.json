@@ -2,9 +2,9 @@
     "reserve": [
         {"username": "xxxxxxxxxx",
         "password": "xxxxxxxxx",
-        "time": ["12:30","21:30"],
-        "roomid":"13502",
-        "seatid":["237"],
+        "time": ["08:00","21:30"],
+        "roomid":"13495",
+        "seatid":["315"],
         "daysofweek": ["Monday" , "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
     }
     ]
